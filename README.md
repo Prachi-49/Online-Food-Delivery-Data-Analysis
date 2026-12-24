@@ -6,7 +6,7 @@ This interactive **Power BI Dashboard** provides a comprehensive analysis of onl
 ---
 
 ## 📷 Dashboard Preview
-![Food Delivery Performance & Revenue Dashboard](FD_Dashboard.jpg)
+<img width="1027" height="587" alt="Food-Delivery_Dashboard" src="https://github.com/user-attachments/assets/2ea95c90-2bb8-465b-9150-c3d575685209" />
 
 ---
 
